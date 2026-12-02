@@ -1,0 +1,282 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>SkillUp — Kişisel Gelişim ve Sertifika Platformu</title>
+  <link rel="stylesheet" href="css/style.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" />
+</head>
+<body>
+
+  <!-- Phone Frame -->
+  <div class="phone-frame">
+    <div class="phone-screen" id="app">
+
+      <!-- SCREENS -->
+      <div class="screen active" id="screen-home">
+        <div class="topbar">
+          <div>
+            <p class="greeting">Merhaba, Nazife 👋</p>
+            <p class="subtext">Bugün ne öğreniyoruz?</p>
+          </div>
+          <div class="avatar">NF</div>
+        </div>
+        <div class="search-bar">🔍 Kurs ara...</div>
+        <p class="section-title">Devam Eden Dersler</p>
+        <div class="course-card" onclick="navigate('derslerim')">
+          <div class="course-icon" style="background:#4F46E5">🤖</div>
+          <div class="course-info">
+            <p class="course-name">Yapay Zekaya Giriş</p>
+            <p class="course-meta">12/24 ders • %50</p>
+            <div class="progress-bar"><div class="progress-fill" style="width:50%"></div></div>
+          </div>
+        </div>
+        <div class="course-card" onclick="navigate('derslerim')">
+          <div class="course-icon" style="background:#06B6D4">📊</div>
+          <div class="course-info">
+            <p class="course-name">Python ile Veri Analizi</p>
+            <p class="course-meta">5/20 ders • %25</p>
+            <div class="progress-bar"><div class="progress-fill" style="width:25%"></div></div>
+          </div>
+        </div>
+        <p class="section-title">Önerilen Kurslar</p>
+        <div class="horizontal-scroll">
+          <div class="suggest-card" onclick="navigate('kesif')">
+            <div style="font-size:28px">🧠</div>
+            <p>Makine Öğrenmesi</p>
+            <span>42 ders</span>
+          </div>
+          <div class="suggest-card" onclick="navigate('kesif')">
+            <div style="font-size:28px">📱</div>
+            <p>React Native</p>
+            <span>30 ders</span>
+          </div>
+          <div class="suggest-card" onclick="navigate('kesif')">
+            <div style="font-size:28px">☁️</div>
+            <p>Cloud & DevOps</p>
+            <span>35 ders</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- KEŞFET -->
+      <div class="screen" id="screen-kesif">
+        <div class="page-header">
+          <p class="page-title">Keşfet</p>
+          <p class="page-sub">İlgine göre kurslar</p>
+        </div>
+        <div class="search-bar">🔍 Kurs veya konu ara...</div>
+        <div class="filter-row">
+          <span class="filter active">Tümü</span>
+          <span class="filter">Yapay Zeka</span>
+          <span class="filter">Veri</span>
+          <span class="filter">Web</span>
+        </div>
+        <div class="course-list-card">
+          <div class="course-icon" style="background:#4F46E5">🤖</div>
+          <div class="course-info">
+            <p class="course-name">Yapay Zekaya Giriş</p>
+            <p class="course-meta">24 ders • 8 saat • Başlangıç</p>
+          </div>
+          <button class="btn-sm">Başla</button>
+        </div>
+        <div class="course-list-card">
+          <div class="course-icon" style="background:#06B6D4">📊</div>
+          <div class="course-info">
+            <p class="course-name">Python ile Veri Analizi</p>
+            <p class="course-meta">20 ders • 6 saat • Orta</p>
+          </div>
+          <button class="btn-sm">Başla</button>
+        </div>
+        <div class="course-list-card">
+          <div class="course-icon" style="background:#F59E0B">🧠</div>
+          <div class="course-info">
+            <p class="course-name">Makine Öğrenmesi</p>
+            <p class="course-meta">42 ders • 15 saat • İleri</p>
+          </div>
+          <button class="btn-sm">Başla</button>
+        </div>
+        <div class="course-list-card">
+          <div class="course-icon" style="background:#4F46E5">📱</div>
+          <div class="course-info">
+            <p class="course-name">React Native</p>
+            <p class="course-meta">30 ders • 10 saat • Orta</p>
+          </div>
+          <button class="btn-sm">Başla</button>
+        </div>
+      </div>
+
+      <!-- DERSLERİM -->
+      <div class="screen" id="screen-derslerim">
+        <div class="page-header">
+          <p class="page-title">Derslerim</p>
+          <p class="page-sub">Kayıtlı kursların</p>
+        </div>
+        <div class="tab-row">
+          <span class="tab active">Devam Eden</span>
+          <span class="tab">Tamamlanan</span>
+        </div>
+        <div class="lesson-card">
+          <div class="lesson-header">
+            <div class="course-icon sm" style="background:#4F46E5">🤖</div>
+            <div>
+              <p class="course-name">Yapay Zekaya Giriş</p>
+              <p class="course-meta">Ders 13: Sinir Ağları</p>
+            </div>
+          </div>
+          <div class="progress-bar"><div class="progress-fill" style="width:50%"></div></div>
+          <div style="display:flex;justify-content:space-between;align-items:center;margin-top:10px">
+            <span class="course-meta">%50 tamamlandı</span>
+            <button class="btn-primary">Devam Et ▶</button>
+          </div>
+        </div>
+        <div class="lesson-card">
+          <div class="lesson-header">
+            <div class="course-icon sm" style="background:#06B6D4">📊</div>
+            <div>
+              <p class="course-name">Python ile Veri Analizi</p>
+              <p class="course-meta">Ders 6: Pandas ile Veri Temizleme</p>
+            </div>
+          </div>
+          <div class="progress-bar"><div class="progress-fill" style="width:25%"></div></div>
+          <div style="display:flex;justify-content:space-between;align-items:center;margin-top:10px">
+            <span class="course-meta">%25 tamamlandı</span>
+            <button class="btn-primary">Devam Et ▶</button>
+          </div>
+        </div>
+      </div>
+
+      <!-- ALIŞTIRMALAR -->
+      <div class="screen" id="screen-alistirma">
+        <div class="page-header">
+          <p class="page-title">Alıştırmalar</p>
+          <p class="page-sub">Bilgini pekiştir</p>
+        </div>
+        <div class="quiz-card">
+          <p class="quiz-label">Günlük Quiz</p>
+          <p class="course-name" style="margin:8px 0">Yapay Zeka — Sinir Ağları</p>
+          <p class="course-meta">5 soru • ~10 dakika</p>
+          <button class="btn-primary" style="margin-top:12px;width:100%" onclick="showQuiz()">Quize Başla</button>
+        </div>
+        <div class="quiz-card">
+          <p class="quiz-label" style="background:#06B6D4">Pratik Görev</p>
+          <p class="course-name" style="margin:8px 0">Python — Pandas Alıştırması</p>
+          <p class="course-meta">Veri seti analizi • ~20 dakika</p>
+          <button class="btn-outline" style="margin-top:12px;width:100%">Göreve Git</button>
+        </div>
+        <!-- Mini Quiz -->
+        <div id="quiz-box" style="display:none" class="quiz-card">
+          <p class="quiz-label">Soru 1 / 5</p>
+          <p class="course-name" style="margin:8px 0">Yapay zekada "eğitim verisi" ne işe yarar?</p>
+          <div class="quiz-options">
+            <div class="quiz-option" onclick="selectOption(this, true)">Modelin öğrenmesini sağlar</div>
+            <div class="quiz-option" onclick="selectOption(this, false)">Kullanıcı verilerini siler</div>
+            <div class="quiz-option" onclick="selectOption(this, false)">Sunucu hızını artırır</div>
+          </div>
+        </div>
+      </div>
+
+      <!-- İLERLEME TAKİBİ -->
+      <div class="screen" id="screen-ilerleme">
+        <div class="page-header">
+          <p class="page-title">İlerleme Takibi</p>
+          <p class="page-sub">Bu haftaki durumun</p>
+        </div>
+        <div class="stat-row">
+          <div class="stat-box">
+            <p class="stat-num">17</p>
+            <p class="stat-label">Ders</p>
+          </div>
+          <div class="stat-box">
+            <p class="stat-num">4,5</p>
+            <p class="stat-label">Saat</p>
+          </div>
+          <div class="stat-box">
+            <p class="stat-num">3</p>
+            <p class="stat-label">Rozet</p>
+          </div>
+        </div>
+        <p class="section-title">Haftalık Aktivite</p>
+        <div class="bar-chart">
+          <div class="bar-col"><div class="bar" style="height:40%"></div><span>Pzt</span></div>
+          <div class="bar-col"><div class="bar" style="height:70%"></div><span>Sal</span></div>
+          <div class="bar-col"><div class="bar" style="height:55%"></div><span>Çar</span></div>
+          <div class="bar-col"><div class="bar" style="height:90%"></div><span>Per</span></div>
+          <div class="bar-col"><div class="bar" style="height:30%"></div><span>Cum</span></div>
+          <div class="bar-col"><div class="bar" style="height:60%"></div><span>Cmt</span></div>
+          <div class="bar-col"><div class="bar" style="height:20%"></div><span>Paz</span></div>
+        </div>
+        <p class="section-title">Rozetlerim</p>
+        <div class="badge-row">
+          <div class="badge">🔥<span>7 Gün Serisi</span></div>
+          <div class="badge">⭐<span>İlk Kurs</span></div>
+          <div class="badge">🏆<span>Quiz Ustası</span></div>
+        </div>
+      </div>
+
+      <!-- SERTİFİKALARIM -->
+      <div class="screen" id="screen-sertifika">
+        <div class="page-header">
+          <p class="page-title">Sertifikalarım</p>
+          <p class="page-sub">Kazandıkların</p>
+        </div>
+        <div class="cert-card">
+          <div class="cert-top">
+            <span style="font-size:32px">🏅</span>
+            <div>
+              <p class="course-name" style="color:white">Web Geliştirmeye Giriş</p>
+              <p style="color:rgba(255,255,255,0.8);font-size:12px">Tamamlandı: Ocak 2026</p>
+            </div>
+          </div>
+          <div class="cert-actions">
+            <button class="cert-btn">⬇ İndir</button>
+            <button class="cert-btn">in LinkedIn'e Ekle</button>
+            <button class="cert-btn">↗ Paylaş</button>
+          </div>
+        </div>
+        <div class="locked-cert">
+          <span style="font-size:28px">🔒</span>
+          <div>
+            <p class="course-name">Yapay Zekaya Giriş</p>
+            <p class="course-meta">%50 tamamlandı — devam et</p>
+          </div>
+        </div>
+        <div class="locked-cert">
+          <span style="font-size:28px">🔒</span>
+          <div>
+            <p class="course-name">Python ile Veri Analizi</p>
+            <p class="course-meta">%25 tamamlandı — devam et</p>
+          </div>
+        </div>
+      </div>
+
+    </div><!-- end phone-screen -->
+
+    <!-- BOTTOM NAV -->
+    <div class="bottom-nav">
+      <div class="nav-item active" onclick="navigate('home')" id="nav-home">
+        <span>🏠</span><p>Ana Sayfa</p>
+      </div>
+      <div class="nav-item" onclick="navigate('kesif')" id="nav-kesif">
+        <span>🔭</span><p>Keşfet</p>
+      </div>
+      <div class="nav-item" onclick="navigate('derslerim')" id="nav-derslerim">
+        <span>📚</span><p>Derslerim</p>
+      </div>
+      <div class="nav-item" onclick="navigate('alistirma')" id="nav-alistirma">
+        <span>✏️</span><p>Alıştırma</p>
+      </div>
+      <div class="nav-item" onclick="navigate('ilerleme')" id="nav-ilerleme">
+        <span>📈</span><p>İlerleme</p>
+      </div>
+      <div class="nav-item" onclick="navigate('sertifika')" id="nav-sertifika">
+        <span>🏅</span><p>Sertifika</p>
+      </div>
+    </div>
+
+  </div><!-- end phone-frame -->
+
+  <script src="js/app.js"></script>
+</body>
+</html>
